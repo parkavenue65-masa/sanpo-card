@@ -17,3 +17,14 @@ a { color: var(--accent); }
 .mail { font-size: 20px; font-weight: 600; }
 .date { margin-top: 40px; color: var(--sub); font-size: 16px; }
 .links { margin-top: 40px; font-size: 16px; }
+.hero { text-align: center; }
+.hero .icon { margin: 0 auto; }
+.mame { display: block; margin: 0 auto 8px; height: auto; }
+.lead { text-align: left; margin-top: 20px; }
+.get { display: block; max-width: 420px; margin: 8px auto 20px; padding: 14px 18px; border-radius: 18px;
+  background: var(--accent); color: #fff; font-size: 23px; font-weight: 700; line-height: 1.4;
+  text-align: center; text-decoration: none; }
+.get small { display: block; font-size: 16px; font-weight: 600; }
+.get:active { opacity: .8; }
+.shots { display: flex; gap: 12px; overflow-x: auto; margin: 20px -18px; padding: 0 18px; }
+.shots img { width: 220px; height: auto; flex: none; border-radius: 18px; border: 1px solid var(--line); }
