@@ -10,58 +10,64 @@
 <main>
 <p class="back"><a href="en.html">← WalkCards</a></p>
 <h1>Privacy Policy</h1>
-<p>WalkCards (“the app”) is built to keep your walks on your own phone. This page explains what information is used, where it goes, and why.</p>
+<p>WalkCards ("the app") is provided by the WalkCards team. The app is built around keeping the routes you walk on your own phone. This page explains what information is used, where, and for what.</p>
 
-<h2>1. What stays on your phone</h2>
-<p>The following is saved only on your phone. It is never sent to us or to anyone else.</p>
+<h2>1. Kept only on your phone</h2>
+<p>The following is saved only on this phone and is not sent to us or to anyone else.</p>
 <ul>
-<li>Your routes (location history), distance and time</li>
-<li>Your step count (read from Apple Health or Health Connect)</li>
-<li>Your walking pattern (tempo and rhythm, calculated from your phone’s motion)</li>
-<li>Pins, and the photos and notes on them</li>
-<li>The home location you set</li>
-<li>Courses you make, star ratings and settings</li>
+<li>Routes you walked (location records), distance and time</li>
+<li>Step counts (read from Health / Health Connect)</li>
+<li>Walking style (tempo and rhythm, calculated from the motion of your phone)</li>
+<li>Pins, and the photos and comments on them</li>
+<li>Your home location, if you set it (except when used for "Course routes" below)</li>
+<li>Courses you made, star ratings and settings</li>
 </ul>
 
-<h2>2. What is sent to other services</h2>
+<h2>2. Sent outside</h2>
 <p>To make the app work, the following is sent to outside services.</p>
 <ul>
-<li>Maps: the area you are viewing is sent to Google (Google Maps) to load the map.</li>
-<li>Weather: your approximate location, rounded to about 10 km, is sent to MET Norway (the Norwegian Meteorological Institute) to load the weather.</li>
-<li>Course routes: the points you tap on the map, and your current location when finding the way to the start of a course, are sent to a routing service (openrouteservice by HeiGIT). On the sharing screen, the two end points of the shared route are also sent, to close the route into a loop.</li>
-<li>Place search: the text you type, your approximate location rounded to about 1 km, and the place you choose are sent to Google (Places API).</li>
-<li>Place names: the first point of your walk is sent to your phone’s map service (Apple on iPhone, Google on Android) to look up the name of the area.</li>
+<li>Map: the area on screen is sent to Google (Google Maps) to load the map.</li>
+<li>Weather: an approximate position rounded to about 10 km is sent to MET Norway (the Norwegian Meteorological Institute) to load the weather.</li>
+<li>Course routes: the points you tap on the map, and your current position when finding the way to the start of a course, are sent to a routing service (openrouteservice by HeiGIT). If you set your home and make a course that starts there, that place is sent too. When you choose a course by walking time, your current position is sent to make a loop. On the screen for sharing a card, the two ends of the route to be shared are also sent, to close a walk that returns to its start into a loop.</li>
+<li>Place search: the text you type, an approximate position rounded to about 1 km, and the place you choose are sent to Google (Places API).</li>
+<li>Everyone's cards nearby: when you open Nearby, the names of the areas around you (squares of about 5 km) are sent to the server that holds the cards (Firebase by Google) to load the cards there. Your exact position is not sent.</li>
+<li>Place names: the first point of each walk is sent to the map service of your phone (Apple on iPhone, Google on Android) to look up the names of the prefecture and city.</li>
 </ul>
-<p>Your name and email address are never sent to these services.</p>
+<p>Your name and email address are not sent to these services.</p>
+<p>If you use iCloud Backup on iPhone, this app's records are included in your own iCloud as part of the backup of your phone (we cannot see them). On Android, they are not included in Google backup.</p>
 
-<h2>3. What is shared in Everyone’s cards</h2>
-<p>Only the cards you choose to share are placed on our server (Google Firebase), where other people using the app can see them. What is placed there:</p>
+<h2>3. Shared to everyone's cards</h2>
+<p>Only the cards for which you tap "Share" are placed on a server (Firebase by Google) so that other people who use the app can see them. The following is placed there.</p>
 <ul>
-<li>The route line as you walked it (walks that pass near your home can’t be shared; up to version 1.0.11, the start and end were cut off)</li>
-<li>The title, the name of the area, and the length of the route</li>
-<li>Your profile nickname (or “A walker” if you have none), and how your Kokedama looked when you shared the card (level, color and outfit)</li>
-<li>Only if you choose: the card’s note, the location, name and note of each pin, and photos (made smaller, with location and date information removed), and the video on the card (up to 10 seconds, without sound)</li>
+<li>The line of the route you walked (walks that pass near your home cannot be shared)</li>
+<li>The title, the names of the prefecture and city, and the length of the route</li>
+<li>Your profile nickname ("A walker" if you have none) and how Mame looked when you shared the card (level and color)</li>
+<li>The date and time you shared it, a rough mark of where the route starts (a square of about 5 km) used to find nearby cards, and the number that tells users apart</li>
+<li>Only when you choose to: the card comment, the places, names and comments of pins, and photos (made smaller, with location and date data removed), and silent video</li>
 </ul>
-<p>The date and time of your walk, how long it took, your steps and your walking pattern are never placed there.</p>
-<p>When you comment on someone’s card, the comment and your profile nickname (or “A walker”) can be seen by others.</p>
-<p>If you choose a photo for “Your mark on comments” in Settings, that photo (made smaller, with location and date information removed) is also placed on the server and can be seen by others, such as next to your comments.</p>
+<p>The date and time, duration, steps and walking style of the walk are not placed there.</p>
+<p>When you comment on another person's card, the text and your profile nickname ("A walker" if you have none) are visible to others.</p>
+<p>If you choose a photo for "Your mark on comments" in Settings, that photo (made smaller, with location and date data removed) is also placed on the server and is visible to others next to your comments.</p>
+<p>Your public profile shows others the list of cards you shared, your nickname, how Mame looks, this photo and, only if you write one, a short introduction. Because your cards are listed together, the more you share, the easier it is to tell which area you often walk in.</p>
 
 <h2>4. Signing in</h2>
-<p>When you use Everyone’s cards, the app creates an ID to tell users apart, without asking your name (anonymous sign-in). If you sign in with Apple or Google in Settings, that account’s email address and similar details are linked to the ID. This lets you remove the cards you shared even after changing phones. It is never shown to others.</p>
+<p>When you use everyone's cards, only a number that tells users apart is created, without asking your name (anonymous sign-in). If you sign in with an Apple or Google account in Settings, the email address and other details of that account are linked to that number. This is so that you can remove the cards you shared even after changing phones. It is not visible to others.</p>
 
-<h2>5. Reports and blocking</h2>
-<p>When you report a card or comment, we receive which card (or comment) it is, the writer’s ID, the reason you chose, and your ID. We review it and remove anything that breaks the rules. People you hide are remembered only on your phone.</p>
+<h2>5. Following, reporting and hiding</h2>
+<p>People you follow are remembered only on this phone. Neither they nor anyone else is told when you follow or unfollow. To load their cards, the app asks the server for cards with their numbers, but no list of who you follow is kept on the server.</p>
+<p>When you report a card, comment or person, we receive which card (or comment) it is, the number of the person who wrote it, the reason you chose, and your number. We check it and remove anything that breaks the rules. People you choose to hide are remembered only on this phone.</p>
 
 <h2>6. Ads and analytics</h2>
-<p>The app shows no ads. It contains no tools for ad tracking or behavioral analytics. We never sell your information or give it to other companies for marketing.</p>
+<p>The app shows no ads. It contains no tools for ad tracking or behavior analytics. We do not sell the information we collect or give it to other companies for advertising.</p>
 
-<h2>7. Deleting your data</h2>
+<h2>7. How to delete</h2>
 <ul>
-<li>You can stop sharing a card anytime, from the card or from Everyone’s cards. When you do, its route, photos, video and comments are removed from the server.</li>
-<li>You can remove your comment photo from the server with “Remove the photo” in Settings.</li>
-<li>You can delete your own comments with the trash button next to them.</li>
-<li>In Settings, “Delete account and shared data” removes everything on the server and your user ID (including the link to any account you signed in with).</li>
-<li>The records on your phone are removed when you delete a card, or when you delete the app.</li>
+<li>You can stop sharing a card anytime, from the card screen or from everyone's cards. When you do, its route, photos, videos and comments are removed from the server.</li>
+<li>You can delete a comment you wrote from the "…" to its right.</li>
+<li>You can remove your comment photo from the server with "Remove the photo" in Settings.</li>
+<li>Your introduction is removed from the server when you empty it in "Public profile" in Settings.</li>
+<li>With "Delete account and shared data" in Settings, you can delete everything placed on the server and your user number (including the link to a signed-in account).</li>
+<li>Records on your phone are removed when you delete cards one by one, or delete the app.</li>
 </ul>
 
 <h2>8. Children</h2>
@@ -73,7 +79,7 @@
 <h2>10. Contact</h2>
 <p>If you have a question, or want any information removed, please contact us at the address on the <a href="en.html#contact">support page</a>.</p>
 
-<p class="date">Effective November 28, 2026. Updated December 16, 2026.</p>
+<p class="date">Effective November 28, 2026. Updated December 18, 2026.</p>
 <p class="links"><a href="privacy.html">日本語</a></p>
 </main>
 </body>
